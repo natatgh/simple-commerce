@@ -1,0 +1,108 @@
+﻿<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vendedor | Simple Commerce</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=JetBrains+Mono:wght@500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="bg-shape bg-shape-a"></div>
+    <div class="bg-shape bg-shape-b"></div>
+
+    <header class="topbar">
+      <div>
+        <div class="brand-row">
+          <span class="brand-mark">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 7l9-4 9 4-9 4-9-4z"></path>
+              <path d="M3 7v10l9 4 9-4V7"></path>
+            </svg>
+          </span>
+          <p class="eyebrow">Painel do Vendedor</p>
+        </div>
+        <h1>Simple Commerce</h1>
+      </div>
+      <div class="session-box">
+        <p id="sessionText">Carregando...</p>
+        <button id="logoutBtn" class="ghost">Sair</button>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="panel">
+        <h2 class="title-row">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10h18"></path><path d="M5 10v9h14v-9"></path><path d="M4 10l1-5h14l1 5"></path></svg>
+          Configuracao da loja
+        </h2>
+        <p class="section-note">Mantenha o nome e descricao da sua loja atualizados.</p>
+        <form id="storeForm" class="stack">
+          <label>
+            Nome da loja
+            <input type="text" name="storeName" required />
+          </label>
+          <label>
+            Descricao da loja
+            <textarea name="storeDescription" rows="2"></textarea>
+          </label>
+          <button type="submit">Salvar loja</button>
+        </form>
+      </section>
+
+      <section class="panel">
+        <h2 class="title-row">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg>
+          Novo produto
+        </h2>
+        <p class="section-note">Cadastre novos produtos para ampliar sua vitrine.</p>
+        <form id="productForm" class="stack">
+          <label>
+            Nome
+            <input type="text" name="name" required />
+          </label>
+          <label>
+            Descricao
+            <textarea name="description" rows="2"></textarea>
+          </label>
+          <div class="split">
+            <label>
+              Preco
+              <input type="number" name="price" min="0" step="0.01" required />
+            </label>
+            <label>
+              Estoque
+              <input type="number" name="stock" min="0" step="1" required />
+            </label>
+          </div>
+          <button type="submit">Cadastrar produto</button>
+        </form>
+      </section>
+
+      <section class="panel">
+        <h2 class="title-row">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4-9-4z"></path><path d="M3 7v10l9 4 9-4V7"></path></svg>
+          Meus produtos
+        </h2>
+        <div id="sellerProductsList" class="list"></div>
+      </section>
+
+      <section class="panel">
+        <h2 class="title-row">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"></rect><path d="M8 7h8M8 11h8M8 15h5"></path></svg>
+          Pedidos recebidos
+        </h2>
+        <div id="sellerOrdersList" class="list"></div>
+      </section>
+    </main>
+
+    <aside id="toast" class="toast" hidden></aside>
+
+    <script type="module" src="/js/seller.js"></script>
+  </body>
+</html>

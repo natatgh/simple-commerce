@@ -1,0 +1,63 @@
+﻿<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login | Simple Commerce</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=JetBrains+Mono:wght@500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="bg-shape bg-shape-a"></div>
+    <div class="bg-shape bg-shape-b"></div>
+
+    <header class="topbar">
+      <div>
+        <div class="brand-row">
+          <span class="brand-mark">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 7l9-4 9 4-9 4-9-4z"></path>
+              <path d="M3 7v10l9 4 9-4V7"></path>
+            </svg>
+          </span>
+          <p class="eyebrow">Simple Commerce</p>
+        </div>
+        <h1>Entrar</h1>
+      </div>
+      <a class="link-btn" href="/register">Criar conta</a>
+    </header>
+
+    <main class="layout narrow">
+      <section class="panel auth-panel">
+        <h2 class="title-row">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 20a8 8 0 0 1 16 0"></path></svg>
+          Login
+        </h2>
+        <p class="section-note">Acesse sua conta para comprar ou gerenciar sua loja.</p>
+        <form id="loginForm" class="stack">
+          <label>
+            Email
+            <input type="email" name="email" required />
+          </label>
+          <label>
+            Senha
+            <input type="password" name="password" required />
+          </label>
+          <button type="submit">Entrar</button>
+        </form>
+        <p class="muted">
+          Ainda nao possui conta? <a href="/register">Registrar agora</a>
+        </p>
+      </section>
+    </main>
+
+    <aside id="toast" class="toast" hidden></aside>
+
+    <script type="module" src="/js/login.js"></script>
+  </body>
+</html>

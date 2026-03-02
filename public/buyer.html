@@ -1,0 +1,90 @@
+﻿<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Comprador | Simple Commerce</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=JetBrains+Mono:wght@500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="bg-shape bg-shape-a"></div>
+    <div class="bg-shape bg-shape-b"></div>
+
+    <header class="topbar">
+      <div>
+        <div class="brand-row">
+          <span class="brand-mark">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 7l9-4 9 4-9 4-9-4z"></path>
+              <path d="M3 7v10l9 4 9-4V7"></path>
+            </svg>
+          </span>
+          <p class="eyebrow">Painel do Comprador</p>
+        </div>
+        <h1>Simple Commerce</h1>
+      </div>
+      <div class="session-box">
+        <p id="sessionText">Carregando...</p>
+        <button id="logoutBtn" class="ghost">Sair</button>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="panel">
+        <div class="row-between">
+          <h2 class="title-row">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4-9-4z"></path><path d="M3 7v10l9 4 9-4V7"></path></svg>
+            Catalogo de produtos
+          </h2>
+          <div class="inline">
+            <label for="sellerFilter">Filtrar por vendedor</label>
+            <select id="sellerFilter"></select>
+          </div>
+        </div>
+        <p class="section-note">Explore produtos de diferentes lojas e adicione ao carrinho.</p>
+        <div id="productsGrid" class="grid"></div>
+      </section>
+
+      <section class="panel">
+        <h2 class="title-row">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10h18"></path><path d="M5 10v9h14v-9"></path><path d="M4 10l1-5h14l1 5"></path></svg>
+          Vendedores
+        </h2>
+        <p class="section-note">Veja perfis das lojas e detalhes de produtos por vendedor.</p>
+        <div id="sellersList" class="list"></div>
+        <article id="sellerDetail" class="seller-detail" hidden></article>
+      </section>
+
+      <section class="panel">
+        <div class="row-between">
+          <h2 class="title-row">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 10.2a1 1 0 0 0 1 .8h8.8a1 1 0 0 0 1-.8L20 7H7"></path><circle cx="10" cy="19" r="1"></circle><circle cx="17" cy="19" r="1"></circle></svg>
+            Meu carrinho
+          </h2>
+          <button id="checkoutBtn">Finalizar compra</button>
+        </div>
+        <p id="cartTotal" class="mono">Total: R$ 0,00</p>
+        <div id="cartList" class="list"></div>
+      </section>
+
+      <section class="panel">
+        <h2 class="title-row">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"></rect><path d="M8 7h8M8 11h8M8 15h5"></path></svg>
+          Meus pedidos
+        </h2>
+        <p class="section-note">Acompanhe status e historico dos seus pedidos.</p>
+        <div id="buyerOrdersList" class="list"></div>
+      </section>
+    </main>
+
+    <aside id="toast" class="toast" hidden></aside>
+
+    <script type="module" src="/js/buyer.js"></script>
+  </body>
+</html>
